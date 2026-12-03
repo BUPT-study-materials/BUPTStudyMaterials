@@ -39,6 +39,8 @@
 
 - [MDN](https://developer.mozilla.org/zh-CN/)：学习 Web 开发的网站
 
+- [BotsTest](https://botstest.com/)：查找机器人学习路线、具身智能模型、数据集和评测基准。
+
 ### 社区
 
 - [北邮人开源社区](https://byrio.org/)
